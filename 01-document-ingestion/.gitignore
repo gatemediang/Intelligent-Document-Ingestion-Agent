@@ -1,0 +1,9 @@
+.env
+*.db
+*.sqlite
+*.sqlite3
+logs/
+venv/
+__pycache__/
+.DS_Store
+eval_results.json
